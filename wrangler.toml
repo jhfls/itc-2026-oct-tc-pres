@@ -1,0 +1,11 @@
+"$schema" = "https://www.unpkg.com/wrangler@4/config-schema.json"
+name = "itc-2026-oct-tc-pres"
+compatibility_date = "2026-10-01"
+
+[assets]
+directory = "./dist"
+not_found_handling = "single-page-application"
+
+[route]
+pattern = "itc-2026-oct-tc-pres.jhfls.org"
+custom_domain = true
