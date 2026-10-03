@@ -1,13 +1,10 @@
 ---
 theme: '@jhfls/slidev-theme-itc'
-title: ITC 2026 国庆集训 · 从想法到工程
-info: 10.2 Day 1 —— 破冰 / 工程概念 / 环境 / 项目准备
-duration: 120min
-class: text-center
-layout: intro
+title: ITC 2026 国庆创客集训
+layout: section
 ---
 
-# ITC 2026 国庆集训
+# ITC 2026 国庆创客集训
 
 <Link to="day1">10.2</Link> / <Link to="day2">10.3</Link> / <Link to="day3">10.4</Link>
 
@@ -310,11 +307,97 @@ layout: section
 
 ```mermaid
 flowchart LR
-  A[想法] --> B[原型<br/>能跑就行]
-  B --> C[反馈<br/>给人用]
-  C --> D[改进<br/>只改一点]
+  A[想法] --> B[最简单的原型]
+  B --> C[评价反馈]
+  C --> D[小步改进]
   D --> B
 ```
+
+---
+
+# 关于网络的一些注意事项
+
+噔噔咚
+
+为了避免网络中心的一些问题，我们用的 `Cudy-8FB4-5G` WiFi 用的是移动数据。
+
+然而，昨天一天就用掉了 <span class="text-red-500 font-bold">36GB</span> 的流量，我们无法继续承担这样的费用。
+
+因此，现在改用不按流量计费的 `kechuangzhongxin` WiFi，密码请询问金星。
+
+但是，这个 WiFi 限制 16 个客户端接入。所以需要若干台设备开启热点，二次转发给其他设备。
+
+同时，请大家避免下载更新 app 等高网络占用行为。
+
+---
+
+# 开始第一个项目
+
+Let's go!
+
+自由组队，从 idea 出发，用 AI 从零做出一个能运行的小项目。
+
+建议的时间表：
+
+- 今天 13:00 – 13:30：确定 idea，找共同目标的队友，明确项目的价值，列出输入、输出、约束
+- 今天 13:30 – 14:30：做出能跑通一次主流程的 demo
+- 今天 14:30 – 14:50：队伍间交流，互相找 bug，提建议
+- 今天 14:50 – 16:00：迭代改进
+- 明天 13:00 – 13:40：整理材料，准备展示
+- 明天 13:40 – 14:00：预演，提交
+
+过程中每个项目<span class="text-red-500">每小时</span>需要[提交进度](https://jhfls-itc.feishu.cn/share/base/form/shrcnd9TsHQcwcduyJgLWBZvudh)。
+
+可点击上面的链接，或打开飞书集训群“Pin 消息”找到“进度收集表”，或扫描右侧二维码。
+
+<Qr class="w-30 bg-white absolute right-10 bottom-4" content="https://jhfls-itc.feishu.cn/share/base/form/shrcnd9TsHQcwcduyJgLWBZvudh" />
+
+---
+
+# 一些规则
+
+- 1-3 人一组，自由组队
+- 打开 LocalSend，显示的设备名称定为队名，项目名自定
+- 多用 AI，多问同学
+- 如遇问题，可在飞书集训群中发消息求助学长
+
+所有人都要填写[项目信息表](https://jhfls-itc.feishu.cn/share/base/form/shrcntmKlNkw91uJz8YdgbYeQUc)。
+
+可点击上面的链接，或打开飞书集训群“Pin 消息”找到“组队信息表”，或扫描左下二维码。
+
+<Qr class="w-30 bg-white absolute left-14" content="https://jhfls-itc.feishu.cn/share/base/form/shrcntmKlNkw91uJz8YdgbYeQUc" />
+
+---
+
+# 借助 AI 做项目的正确姿势
+
+把 AI 当队友，不是许愿机：
+
+1. **先说三行，再要代码**：把“输入 / 输出 / 约束”粘给 AI，让它先复述理解
+2. **小步要代码**：一次只让它做一件事（“先做报名表单 + 本地保存”），跑通再要下一步
+3. **报错直接贴**：报错截图或终端日志全文复制给 AI，别让 AI 自己猜，别只说“报错了”
+4. **让人做决定**：人来决定功能取舍、UI 风格，AI 只负责执行和给选项
+
+---
+
+# 明天怎么评：评审标准
+
+明天 14:00，每组 5 分钟展示 + 2 分钟问答，顺序现场抽签。
+
+| 维度 | 占比 | 说明 |
+| :--: | :--: | :----- |
+| 解决真问题 | 30% | 是不是身边真实痛点？一句话讲得清吗？ |
+| 能运行 | 30% | 现场 demo 是否能运行？异常输入会不会崩？ |
+| 迭代思路 | 20% | 迭代过程讲得清吗？做了什么、为什么？ |
+| 展示表达 | 20% | 5 分钟内讲完故事 + 演示 + 分工，全员都参与了吗？ |
+
+不要求做完善，但要体现项目成员的在这些维度上的思维。
+
+加分项：
+
+- 现场找人试用过、有真实反馈
+- 设计或细节让人记住
+- 进度提交完整
 
 ---
 routeAlias: day3
@@ -322,3 +405,5 @@ layout: section
 ---
 
 # Day 3
+
+Work in progress

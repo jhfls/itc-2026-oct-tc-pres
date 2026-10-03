@@ -2,7 +2,7 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "build": "slidev build && rm dist/_redirects",
+    "build": "slidev build && rm dist/_redirects dist/404.html",
     "dev": "slidev --open",
     "export": "slidev export"
   },
