@@ -378,8 +378,6 @@ Let's go!
 
 # 明天怎么评：评审标准
 
-明天 14:00，每组 5 分钟展示 + 2 分钟问答，顺序现场抽签。
-
 | 维度 | 占比 | 说明 |
 | :--: | :--: | :----- |
 | 解决真问题 | 30% | 是不是身边真实痛点？一句话讲得清吗？ |
@@ -402,4 +400,25 @@ layout: section
 
 # Day 3
 
-Work in progress
+---
+layout: intro
+class: text-center
+---
+
+<span class="text-3xl">距开始演示还有</span>
+
+<span class="text-8xl font-bold font-mono">
+  <Countdown :target="1791093600000" :warn="1791093000000" />
+</span>
+
+---
+layout: intro
+---
+
+<DemoPage />
+
+---
+layout: intro
+---
+
+# 总结
